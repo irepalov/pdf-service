@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  pdf-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pdf-service
+    restart: unless-stopped
+    ports:
+      - "3001:3000"   # outside 3001, inside container 3000
